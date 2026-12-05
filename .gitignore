@@ -1,0 +1,5 @@
+access/log.txt
+access/settings.ini
+*.obj
+*.exp
+*.lib

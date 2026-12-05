@@ -1,0 +1,8 @@
+LIBRARY ssbc_access
+EXPORTS
+    acc_init
+    acc_speak
+    acc_stop
+    acc_get
+    acc_set
+    acc_free

@@ -1,0 +1,2 @@
+// Accessibility mod (speech, quick character select, CPUs, auto fight). Delete these lines to turn it off.
+if ( file_exists ( "access/init.gml" ) ) execute_file ( "access/init.gml" );
