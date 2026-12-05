@@ -27,7 +27,7 @@ if ( room == rm_sss && instance_exists ( obj_sss_control ) )
   else
 if ( room == rm_classic )
   {
-  t = "Classic mode stage screen. Any game button continues. F8 skips to the next stage. Shift F8 goes straight to the final battle. ";
+  t = "Classic mode stage screen. Any game button continues. F8 skips to the next stage. Shift F8 goes straight to the final battle. These are only for testing, not normal play. For example, Shift F8 lets you quickly hear custom music added to the music folder. ";
   }
   else
 if ( room == rm_main_menu )

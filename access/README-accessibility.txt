@@ -89,8 +89,12 @@ CHARACTER SELECT
 CLASSIC MODE STAGE SCREEN
   Before each stage the mod says which stage it is and who you face.
   Any game button   Continue.
-  F8                Skip to the next stage (for practice and testing).
+  F8                Skip to the next stage.
   Shift+F8          Go straight to the final battle.
+  These two keys are only meant for testing, not for normal play. The game
+  is very customizable: for example, if you add your own songs to the
+  game's music folder (such as music\masterhand for the final battle),
+  Shift+F8 lets you hear them without playing the whole run first.
 
 
 STAGE SELECT

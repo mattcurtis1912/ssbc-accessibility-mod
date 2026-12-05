@@ -47,7 +47,11 @@ an issue and it will be handled right away.
 - **Tab during a match:** everyone's damage and stocks.
 - **Classic mode stage screen:**
   - Says which stage is next and who you face.
-  - F8 skips ahead a stage, and Shift+F8 goes to the final battle.
+  - F8 skips ahead a stage, and Shift+F8 goes straight to the final battle.
+    These keys are only meant for testing, not normal play. The game is very
+    customizable, so if you add your own songs to its `music` folder (for
+    example `music\masterhand` for the final battle), Shift+F8 lets you hear
+    them without playing the whole run first.
 - **F2 on any screen:** lists the keys for that screen.
 
 The full key list is in [`access/README-accessibility.txt`](access/README-accessibility.txt).
