@@ -102,8 +102,9 @@ STAGE SELECT
 
 
 TURNING IT OFF
-  Delete the last two lines of event\events.txt (the ones mentioning the
-  accessibility mod), or put back the backup copy you made when installing.
+  Run accessibility-uninstall.bat in the game folder. Or delete the two
+  lines mentioning the accessibility mod from event\events.txt. The
+  installer saves an untouched copy as event\events.txt.original-backup.
 
 
 FILES

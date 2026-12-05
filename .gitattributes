@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+*.gml text eol=crlf
+*.txt text eol=crlf
+*.dll binary

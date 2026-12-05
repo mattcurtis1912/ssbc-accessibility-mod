@@ -54,17 +54,36 @@ The full key list is in [`access/README-accessibility.txt`](access/README-access
 
 ## Installing
 
-1. Copy the `access` folder into your game folder, the one that contains
-   `SSBC.exe`. The result should be `...\Super Smash Crusade v0.9.5\access\`.
-2. Open the game's `event\events.txt` in a text editor. Make a backup copy of
-   it first.
-3. Add the two lines from [`event/events-addition.txt`](event/events-addition.txt)
-   to the very end of `event\events.txt` and save it.
+You need your own copy of Super Smash Bros. Crusade v0.9.5. Get it from the
+game's official download, not from here.
+
+1. Download the zip file from this project's
+   [Releases page](https://github.com/mattcurtis1912/ssbc-accessibility-mod/releases/latest).
+2. Unzip it into your game folder, the one that contains `SSBC.exe`. It's
+   fine if unzipping makes its own folder inside the game folder.
+3. Double-click `accessibility-install.bat`. It tells you whether it worked.
 4. Start the game. When you reach the main menu it says "Accessibility mod
    ready".
 
-To turn the mod off, delete those two lines again, or put your backup of
-`events.txt` back.
+The installer:
+
+- copies the `access` folder into the game folder if needed
+- saves an untouched copy of `event\events.txt` as
+  `event\events.txt.original-backup`
+- adds two lines to the end of `event\events.txt`
+
+Running it again never adds the lines twice. To update the mod, unzip the new
+version over the old one and run the installer again.
+
+To turn the mod off, double-click `accessibility-uninstall.bat`. It removes
+the two lines, and the game is back to normal.
+
+**Installing by hand:**
+
+1. Copy the `access` folder into the game folder.
+2. Add the two lines from
+   [`access/events-addition.txt`](access/events-addition.txt) to the end of
+   `event\events.txt`.
 
 ## How it works
 
